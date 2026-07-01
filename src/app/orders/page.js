@@ -82,7 +82,7 @@ export default function OrdersPage() {
         ) : orders.length === 0 ? (
           <div className="bg-white p-10 rounded-3xl text-center shadow-sm border border-slate-100 flex flex-col items-center">
             <span className="text-5xl">📦</span>
-            <p className="font-black text-slate-700 mt-4 text-xs tracking-tight">You haven't placed any orders yet.</p>
+            <p className="font-black text-slate-700 mt-4 text-xs tracking-tight">You haven&apos;t placed any orders yet.</p>
             <Link href="/shop" className="inline-block mt-6 bg-indigo-600 hover:bg-indigo-500 text-white font-black text-[10px] uppercase tracking-wider px-8 py-4 rounded-2xl transition cursor-pointer shadow-sm">Start Shopping</Link>
           </div>
         ) : (
