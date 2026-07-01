@@ -84,7 +84,7 @@ export default function Login() {
         </form>
 
         <div className="text-center text-[10px] font-black text-slate-500 uppercase tracking-wider">
-          Don't have an account? <Link href="/register" className="text-indigo-600 hover:underline">Register</Link>
+          Don&apos;t have an account? <Link href="/register" className="text-indigo-600 hover:underline">Register</Link>
         </div>
       </div>
     </div>

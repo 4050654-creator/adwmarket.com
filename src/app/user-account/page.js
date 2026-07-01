@@ -112,7 +112,7 @@ export default function UserAccountPage() {
               </div>
               <div className="space-y-3 max-h-56 overflow-y-auto pr-1">
                 {myOrders.length === 0 ? (
-                  <p className="text-[9px] font-bold text-slate-400 py-6 uppercase tracking-wider text-center">You haven't placed any logistics orders yet.</p>
+                  <p className="text-[9px] font-bold text-slate-400 py-6 uppercase tracking-wider text-center">You haven&apos;t placed any logistics orders yet.</p>
                 ) : (
                   myOrders.map((ord, idx) => (
                     <div key={idx} className="bg-slate-50 p-3.5 rounded-xl border border-slate-100 flex justify-between items-center">

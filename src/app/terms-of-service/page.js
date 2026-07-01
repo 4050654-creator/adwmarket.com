@@ -1,9 +1,9 @@
 import React from 'react';
 import Link from 'next/link';
 
-export function metadata() {
-  return { title: 'Terms of Service | ADW Market' };
-}
+export const metadata = {
+  title: 'Terms of Service | ADW Market',
+};
 
 export default function TermsOfService() {
   return (
